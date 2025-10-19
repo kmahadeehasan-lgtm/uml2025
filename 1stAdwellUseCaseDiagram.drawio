@@ -1,0 +1,121 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="tpm5q7wxiM1_o06Apk-I">
+    <mxGraphModel dx="689" dy="467" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1egFjcenwtgBtscNPb8U-1" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="90" width="500" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-2" value="Propose Campaign" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="180" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-3" value="Record Campaign Details" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="290" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-4" value="Assess Proposed Campaign" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="305" y="430" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-5" value="Request Revision" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="550" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-6" value="Commission Campaign" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="690" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-7" value="Produce Advertisements" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="830" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-8" value="Manage Campaign Progress" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="305" y="960" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-10" value="" style="verticalLabelPosition=bottom;sketch=0;html=1;fillColor=#A153A0;verticalAlign=top;align=center;pointerEvents=1;shape=mxgraph.cisco_safe.design.actor_2;" parent="1" vertex="1">
+          <mxGeometry x="880" y="270" width="129" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-11" value="" style="verticalLabelPosition=bottom;sketch=0;html=1;fillColor=#A153A0;verticalAlign=top;align=center;pointerEvents=1;shape=mxgraph.cisco_safe.design.actor_2;" parent="1" vertex="1">
+          <mxGeometry x="910" y="630" width="110" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-12" value="" style="verticalLabelPosition=bottom;sketch=0;html=1;fillColor=#A153A0;verticalAlign=top;align=center;pointerEvents=1;shape=mxgraph.cisco_safe.design.actor_2;" parent="1" vertex="1">
+          <mxGeometry x="40" y="461" width="90" height="109" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-13" value="Customer" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="45" y="590" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-14" value="" style="endArrow=none;html=1;rounded=0;exitX=0.947;exitY=0.323;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.012;entryY=0.499;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="1egFjcenwtgBtscNPb8U-12" target="1egFjcenwtgBtscNPb8U-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="500" as="sourcePoint" />
+            <mxPoint x="150" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-15" value="" style="endArrow=none;html=1;rounded=0;exitX=0.962;exitY=0.44;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="1egFjcenwtgBtscNPb8U-12" target="1egFjcenwtgBtscNPb8U-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="135" y="506" as="sourcePoint" />
+            <mxPoint x="325" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-16" value="" style="endArrow=none;html=1;rounded=0;exitX=0.973;exitY=0.495;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.017;entryY=0.449;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="1egFjcenwtgBtscNPb8U-12" target="1egFjcenwtgBtscNPb8U-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="145" y="516" as="sourcePoint" />
+            <mxPoint x="384" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-19" value="Stop Campaign" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="305" y="1060" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-20" value="Make Payment" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="305" y="1180" width="390" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-21" value="" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="1egFjcenwtgBtscNPb8U-19" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="50" y="590" as="sourcePoint" />
+            <mxPoint x="100" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-22" value="" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="1egFjcenwtgBtscNPb8U-20" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="315" y="1110" as="sourcePoint" />
+            <mxPoint x="110" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-23" value="" style="endArrow=none;html=1;rounded=0;entryX=0.022;entryY=0.623;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.817;exitY=0.308;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="1egFjcenwtgBtscNPb8U-12" target="1egFjcenwtgBtscNPb8U-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="135" y="506" as="sourcePoint" />
+            <mxPoint x="325" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-24" value="Administrative Staff" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="880" y="410" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-25" value="Technical Staff" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="920" y="780" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-26" value="" style="endArrow=none;html=1;rounded=0;exitX=0.986;exitY=0.527;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="1egFjcenwtgBtscNPb8U-3" target="1egFjcenwtgBtscNPb8U-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="430" as="sourcePoint" />
+            <mxPoint x="730" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-27" value="" style="endArrow=none;html=1;rounded=0;entryX=0.014;entryY=0.361;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="1egFjcenwtgBtscNPb8U-4" target="1egFjcenwtgBtscNPb8U-11" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="580" as="sourcePoint" />
+            <mxPoint x="730" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-28" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="1egFjcenwtgBtscNPb8U-7" target="1egFjcenwtgBtscNPb8U-11" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="830" y="840" as="sourcePoint" />
+            <mxPoint x="630" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1egFjcenwtgBtscNPb8U-30" value="" style="endArrow=none;html=1;rounded=0;exitX=0.995;exitY=0.434;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="1egFjcenwtgBtscNPb8U-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="870" y="755" as="sourcePoint" />
+            <mxPoint x="920" y="705" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9aG04qMX0RexesNKciIE-1" value="Adwell System" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="440" y="110" width="100" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
